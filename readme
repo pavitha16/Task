@@ -1,0 +1,38 @@
+AI-Powered Contract Processing System
+
+Project Overview
+This project provides an AI-Powered Contract Processing System that automates the extraction, analysis, and summarization of contracts. It supports PDFs, Word documents, and images (including scanned documents), detects signatures, and provides structured text output for further processing.
+
+## Features
+
+1. Document Ingestion
+   - Upload contracts in multiple formats: PDF, DOCX, JPG, PNG, TIFF, etc.
+
+2. Text Extraction
+   - Extracts text from digital PDFs using pdfplumber.
+   - OCR extraction for scanned PDFs and images using pytesseract.
+   - Text extraction from Word documents using python-docx.
+
+3. Signature Detection
+   - Detects handwritten signatures in the bottom section of documents using OpenCV.
+
+4. OCR for Scanned Documents
+   - Converts scanned images/PDFs into machine-readable text.
+
+5. JSON Output
+   - Returns extracted text, signature presence, and signature image path in JSON format.
+
+## Tech Stack
+
+- Backend: FastAPI
+- Python Libraries:
+  - pytesseract for OCR
+  - pdfplumber for PDF text extraction
+  - python-docx for Word documents
+  - pdf2image for converting PDF pages to images
+  - Pillow for image handling
+  - OpenCV for signature detection
+- Deployment: Uvicorn (ASGI server)
+- Temporary Storage: tempfile module for handling uploaded files
+
+
